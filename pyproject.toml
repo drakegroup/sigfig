@@ -9,7 +9,7 @@ maintainers = [
 license = "MIT"
 requires-python = "<4.0,>=3.8"
 name = "sigfig"
-version = "1.4.0"
+version = "1.4.1"
 description = "Python library for rounding numbers (with expected results)"
 readme = "README.rst"
 keywords = [
