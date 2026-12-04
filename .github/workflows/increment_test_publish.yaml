@@ -28,8 +28,8 @@ jobs:
         run: |
           uv run coverage run test/test.py
           uv run coverage report -m sigfig/sigfig.py
-          rm test/coverage.svg
-          uv run coverage-badge -o test/coverage.svg
+          uv run anybadge --file test/coverage.svg --overwrite \
+            --value "$(uv run coverage report --format=total sigfig/sigfig.py)" coverage
 
       - name: Build docs
         run: |
