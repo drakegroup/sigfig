@@ -4,7 +4,7 @@ on:
 
 jobs:
   oldest_supported_version_test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # setup-python has a Python 3.8 build for this image.
 
     steps:
       - name: Checking out branch
