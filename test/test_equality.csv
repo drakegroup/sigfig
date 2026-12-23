@@ -336,7 +336,7 @@
 ('341234.2576', '.00222');{'cutoff': 30, 'spacing': 3, 'left_spacer': ' '};'341 234.2576 ± 0.0022'
 (199,);{'sigfigs':1, 'mode':ROUND_DOWN};100
 (999,);{'sigfigs':2, 'mode':ROUND_DOWN};990
-('-1.5,);{'s':1, 'mode':ROUND_CEILING};'-1'
+('-1.5',);{'s':1, 'mode':ROUND_CEILING};'-1'
 (-199,);{'sigfigs':1, 'mode':ROUND_DOWN};-100
 (999,);{'sigfigs':2, 'mode':ROUND_UP};1000
 ('1.21',);{'decimals':1, 'mode':ROUND_CEILING};'1.3'
