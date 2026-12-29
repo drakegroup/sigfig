@@ -136,7 +136,7 @@ Output number format notation can be one of ``standard``/``std`` (default) for `
     >>> round('16248055.209', '19923.456', notation='eng')
     '16.25E6 ± 0.02E6'
 
-.. note:: Should not be used in conjunction with kwarg ``format``/``style`` or ``type``/``output_type`` (since that would essentially be asking for conflicting outputs).
+.. note:: Notation requires string output. You can pass ``output_type=str`` before or after ``notation``. Avoid combining ``notation`` with ``format``/``style``.
 
 output_type (type)
 ------------------
@@ -154,7 +154,7 @@ Return type can be any numeric-interpreted type (i.e. :class:`decimal.Decimal`, 
     >>> round(16248055.209, type=Decimal)
     Decimal('16248055.209')
 
-.. note:: Should not be used in conjunction with kwarg ``format``/``style`` or ``notation``/``form`` (since these will require :class:`str` output type).
+.. note:: Use ``output_type=str`` or ``type=str`` if you specify an output type with ``notation``/``form``. Avoid combining ``output_type`` with ``format``/``style``.
 
 spacing, spacer, left_spacer, right_spacer
 ------------------------------------------

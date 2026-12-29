@@ -396,8 +396,8 @@ def _arguments_parse(args, kwargs):
                         given['left_spacer'] = given['right_spacer'] = given[prop]
             elif isinstance(val, type) and issubclass(val, types):
                 given['output_type'] = val
-                if 'prefix' in given:
-                    del given['prefix']
+                if not issubclass(val, str):
+                    given.pop('prefix', None)
             elif val in outputs:
                 if val == '+-':
                     given['separator'] = ' ± '
